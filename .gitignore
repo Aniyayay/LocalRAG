@@ -1,0 +1,49 @@
+# ============================================================
+# LocalRAG .gitignore —— 公开仓库不包含：本地数据、便携运行包、
+# 模型权重、虚拟环境、构建产物、缓存、日志、个人机器残留文件
+# ============================================================
+
+# 本地数据与用户知识库（绝不公开）
+data/
+LocalRAG-Portable/
+models/
+logs/
+config/
+java-backend/data/
+java-backend/.tmp/
+
+# 测试/临时工作区
+.tmp/
+
+# 构建产物与依赖
+java-backend/target/
+frontend/node_modules/
+frontend/dist/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 数据库文件
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# 日志与调试输出
+*.log
+npm-debug.log*
+
+# 编辑器 / 系统文件
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+desktop.ini
+
+# 本地历史遗留文件（早期调试残留，不属于仓库内容）
+/probe.bin
+/ChatView.vue
+/vite.config.js
+/package.json

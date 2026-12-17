@@ -1,0 +1,22 @@
+{
+  "name": "localrag-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "本地知识库智能问答系统 - Vue 3 前端（PHASE 5）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/run-all.mjs"
+  },
+  "dependencies": {
+    "element-plus": "^2.9.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^5.4.11"
+  }
+}
